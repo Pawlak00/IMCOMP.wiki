@@ -1,0 +1,2 @@
+Analiza wyników predykcji
+ - metody
