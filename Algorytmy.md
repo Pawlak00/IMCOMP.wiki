@@ -1,6 +1,9 @@
 # Ręczny obrys
 
+Lekarz ręcznie wyodrębnia kontury nerki, guza, układu kielichowo-miedniczkowego, tętnice, żyły czy torbiele na obrazie tomografii komputerowej. 
+
 # Ręczne zwymiarowanie elipsoidy/walca
+Po dokonaniu ręcznej segmentacji lekarz przybliża obraz nerki do elipsoidy o trzech osiach: długości, szerokości i wysokości. Objętość nerki jest liczona ze wzoru na elipsoidę. 
 
 # Algorytmiczne zwymiarowanie elipsoidy/walca
 
